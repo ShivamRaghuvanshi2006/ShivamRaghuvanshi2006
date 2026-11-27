@@ -1,38 +1,46 @@
 # Shivam Raghuvanshi
 
-IT engineering student at Maharaja Agrasen Institute of Technology, Delhi.
+**Software engineering student at Maharaja Agrasen Institute of Technology, Delhi**
 
-I build software projects to understand how things work, solve practical problems, and improve my coding skills. I’m currently focused on Java, web development, data structures, and core computer science.
+I build Android, web, and systems projects with an emphasis on real functionality, readable code, and practical engineering.
 
-## Projects
+## Current priority
 
-### [LeetNudge](https://github.com/ShivamRaghuvanshi2006/LeetNudge)
-A DSA practice platform for organising problems by topic and difficulty and keeping track of learning progress.
+### [ReelNest](https://github.com/ShivamRaghuvanshi2006/ReelNest)
 
-### [LeetCode Solutions](https://github.com/ShivamRaghuvanshi2006/DSA-leetcode-)
-A collection of problem solutions organised by LeetCode ID, with implementations in Python, Java, and C++.
+An Android download manager and torrent client built with React Native, Expo, Kotlin, and Rust. ReelNest combines ordinary link downloads, torrent and magnet handling, in-app video discovery, subtitle lookup, RSS feeds, and browser-based media downloads.
 
-### [PDForge](https://github.com/ShivamRaghuvanshi2006/PDForge)
-A web-based PDF editor project with a focus on document workflows and a simple interface.
+The native engine uses `librqbit`; ReelNest is a real native application, not a UI-only prototype.
 
-### [shutdown-watch](https://github.com/ShivamRaghuvanshi2006/shutdown-watch)
-A networking project that checks connectivity across layers and explores offline messaging during internet shutdowns.
+**Stack:** React Native 0.88, Expo SDK 58, TypeScript, Kotlin, Rust, librqbit
 
-## Technologies
+## Selected work
 
-- **Languages:** Java, JavaScript, C
-- **Web:** HTML, CSS
-- **Tools:** Git, GitHub, Figma
+| Project | What it demonstrates |
+|---|---|
+| [ReelNest](https://github.com/ShivamRaghuvanshi2006/ReelNest) | Cross-platform UI, Android native modules, Rust integration, download state machines, torrent support, and CI-built APKs |
+| [shutdown-watch](https://github.com/ShivamRaghuvanshi2006/shutdown-watch) | Python networking diagnostics, DNS/TCP/TLS/HTTP probing, delay-tolerant mesh simulation, tests, and an interactive report |
+| [LeetNudge](https://github.com/ShivamRaghuvanshi2006/LeetNudge) | React and Vite application work, DSA tooling, browser-extension code, and 3D UI components |
+| [PDForge](https://github.com/ShivamRaghuvanshi2006/PDForge) | Browser-based PDF editor experiments delivered as standalone HTML builds |
+| [LeetCode solutions](https://github.com/ShivamRaghuvanshi2006/DSA-leetcode-) | Organised data structures and algorithms practice in Python, Java, and C++ |
 
-I’m continuing to build experience with these tools, so this list reflects what I have worked with rather than expertise in every area.
+## Technical skills
 
-## Currently learning
+- **Languages:** Java, Python, JavaScript, TypeScript, C, Rust
+- **Mobile:** React Native, Expo, Android, Kotlin
+- **Web:** React, Vite, HTML, CSS
+- **Systems:** Rust, librqbit, networking, Python standard library
+- **Tooling:** Git, GitHub Actions, Gradle, Cargo, npm
+- **Practice:** Data structures, algorithms, native integrations, automated testing
 
-- Data structures and algorithms
-- Object-oriented programming and software design
-- Building and maintaining full-stack applications
+## Working style
 
-## Find me
+- Build and verify the core behavior before presenting it
+- Keep setup instructions aligned with the repository
+- Use CI and contract tests for native and release-critical changes
+- Distinguish implemented features, experiments, and roadmap ideas
+
+## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/shivam-raghuvanshi-366669381/)
 - [X](https://x.com/NoShiwwam)
