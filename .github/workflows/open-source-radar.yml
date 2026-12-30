@@ -1,0 +1,76 @@
+name: Open Source Issue Radar
+
+on:
+  schedule:
+    # Weekly on Monday at 05:15 UTC (10:45 IST)
+    - cron: "15 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: open-source-issue-radar
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Find beginner-friendly open issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          OWNER: ${{ github.repository_owner }}
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          today="$(date -u +%Y-%m-%d)"
+          since="$(date -u -d '60 days ago' +%Y-%m-%d)"
+          tmp="$(mktemp)"
+
+          for language in Python TypeScript JavaScript Rust Kotlin Java; do
+            gh search issues \
+              --label "good first issue" \
+              --state open \
+              --no-assignee \
+              --updated ">=$since" \
+              --language "$language" \
+              --sort updated \
+              --order desc \
+              --limit 10 \
+              --json number,title,url,repository,updatedAt \
+            | jq -c --arg owner "$OWNER" \
+                '.[] | select(.repository.nameWithOwner | startswith($owner + "/") | not)' \
+              >> "$tmp" || true
+          done
+
+          items="$(jq -s 'unique_by(.url) | sort_by(.updatedAt) | reverse | .[:12]' "$tmp")"
+          count="$(jq 'length' <<< "$items")"
+
+          if [ "$count" -eq 0 ]; then
+            echo "No suitable issues found; leaving the rolling issue unchanged."
+            exit 0
+          fi
+
+          table="$(jq -r '
+            .[]
+            | "| [\(.repository.nameWithOwner)#\(.number)](\(.url)) | \(.title | gsub("[|\\n\\r]"; " ") | .[0:100]) | \(.updatedAt[0:10]) |"
+          ' <<< "$items")"
+
+          body="$(printf '### Weekly snapshot - %s\n\nRead-only discovery of open `good first issue` candidates updated in the last 60 days. Nothing was posted on other repositories. Pick a candidate manually after reading its contributing guide.\n\n| Repository / issue | Title | Updated |\n|---|---|---|\n%s\n\n---\n_Automated search only. No issue was claimed or commented on outside this repository._' "$today" "$table")"
+
+          title="[open-source] Weekly Issue Radar"
+          existing="$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')"
+
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --repo "$GITHUB_REPOSITORY" --body "$body"
+            gh issue edit "$existing" --repo "$GITHUB_REPOSITORY" --add-label "automated-report" || true
+            echo "Updated rolling issue #$existing."
+          else
+            gh label create "automated-report" --repo "$GITHUB_REPOSITORY" --color "1d76db" --description "Generated repository report" --force
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "$body" --label "automated-report"
+          fi
