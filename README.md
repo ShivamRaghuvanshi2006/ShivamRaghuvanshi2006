@@ -1,20 +1,12 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Shivam Raghuvanshi — Software Engineering Portfolio" width="100%" />
+  <img src="assets/header.svg" alt="Shivam Raghuvanshi - Software Engineering Portfolio" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shivam-raghuvanshi-366669381/">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=38bdf8&labelColor=161b22" />
-  </a>
-  <a href="https://x.com/NoShiwwam">
-    <img alt="X" src="https://img.shields.io/badge/X-@NoShiwwam-0d1117?style=flat-square&logo=x&logoColor=a78bfa&labelColor=161b22" />
-  </a>
-  <a href="https://github.com/ShivamRaghuvanshi2006?tab=repositories">
-    <img alt="Repositories" src="https://img.shields.io/badge/Repositories-14%20Public-0d1117?style=flat-square&logo=github&logoColor=c9d1d9&labelColor=161b22" />
-  </a>
-  <a href="mailto:raghuvanshishivam2006@gmail.com">
-    <img alt="Email" src="https://img.shields.io/badge/Contact-Email-0d1117?style=flat-square&logo=gmail&logoColor=8b5cf6&labelColor=161b22" />
-  </a>
+  <a href="https://www.linkedin.com/in/shivam-raghuvanshi-366669381/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=38bdf8&labelColor=111827" /></a>
+  <a href="https://x.com/NoShiwwam"><img alt="X" src="https://img.shields.io/badge/X-@NoShiwwam-0d1117?style=flat-square&logo=x&logoColor=a78bfa&labelColor=111827" /></a>
+  <a href="mailto:raghuvanshishivam2006@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=gmail&logoColor=8b5cf6&labelColor=111827" /></a>
+  <a href="https://github.com/ShivamRaghuvanshi2006?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-14%20public-0d1117?style=flat-square&logo=github&logoColor=cbd5e1&labelColor=111827" /></a>
 </p>
 
 <p align="center">
@@ -23,11 +15,11 @@
 
 ## About
 
-I'm a **BTech Information Technology** student at **Maharaja Agrasen Institute of Technology (MAIT), New Delhi**, focused on building real, verifiable software across **Android systems, full-stack web apps, Python networking tools, and data structures & algorithms**.
+I'm a **BTech Information Technology** student at **Maharaja Agrasen Institute of Technology (MAIT), New Delhi**, building practical software across **Android systems, full-stack web apps, Python networking tools, and data structures & algorithms**.
 
-- **Core Focus:** Java, Python, TypeScript/JavaScript, Android (Kotlin + React Native), Rust native modules, and clean CI/CD automation
-- **Exploring:** Generative AI & ML integrations, developer tooling, UI/UX systems, and lightweight game development
-- **Engineering Principles:** Ship working code backed by tests, keep documentation honest about limitations, and automate repetitive quality checks
+- **Core focus:** Kotlin, Rust, TypeScript/JavaScript, Python, React Native/Expo, and React/Vite
+- **Quality habits:** automated tests, continuous integration, security checks, and documentation that states limitations honestly
+- **Exploring:** developer tooling, network measurement, and useful open-source contributions
 
 <p align="center">
   <img src="assets/divider.svg" alt="" width="100%" />
@@ -35,15 +27,37 @@ I'm a **BTech Information Technology** student at **Maharaja Agrasen Institute o
 
 ## Featured Projects
 
-| Project | Stack | What It Demonstrates | Links |
-| :--- | :--- | :--- | :--- |
-| **[ReelNest](https://github.com/ShivamRaghuvanshi2006/ReelNest)** | `TypeScript` `React Native` `Kotlin` `Rust` | Open-source Android download manager, HLS/DASH video downloader, and torrent client powered by `librqbit`. Includes 160+ contract tests, multi-ABI APK CI builds, subtitle lookup, RSS feeds, and strict log redaction. | [Repo](https://github.com/ShivamRaghuvanshi2006/ReelNest) · [Releases](https://github.com/ShivamRaghuvanshi2006/ReelNest/releases) |
-| **[shutdown-watch](https://github.com/ShivamRaghuvanshi2006/shutdown-watch)** | `Python` `RFC 1035 DNS` `HTML/JS` | Zero-dependency network blocking detector (DNS/TCP/TLS/HTTP probes) and delay-tolerant epidemic mesh simulator with 18 unit tests and an interactive research dashboard. | [Repo](https://github.com/ShivamRaghuvanshi2006/shutdown-watch) · [Live Dashboard](https://shivamraghuvanshi2006.github.io/shutdown-watch/) |
-| **[LeetNudge](https://github.com/ShivamRaghuvanshi2006/LeetNudge)** | `React 18` `Vite` `Tailwind` `MV3 Ext` | Coding practice dashboard with DSA roadmap views, Pomodoro study components, 3D UI scenes, and a companion Chrome Manifest V3 extension. | [Repo](https://github.com/ShivamRaghuvanshi2006/LeetNudge) · [Live App](https://shivamraghuvanshi2006.github.io/LeetNudge/) |
-| **[DSA-leetcode-](https://github.com/ShivamRaghuvanshi2006/DSA-leetcode-)** | `Python` `Java` `SQL` `C++` `JS` | Structured problem-solving archive with **771 problem directories** (604 Python, 104 Java, 36 SQL, 14 C++, 4 JS) organized by LeetCode ID and topic. | [Repo](https://github.com/ShivamRaghuvanshi2006/DSA-leetcode-) |
-| **[PDForge](https://github.com/ShivamRaghuvanshi2006/PDForge)** | `JavaScript` `HTML5` `PDF.js` | Standalone browser-based PDF editor prototype (v2.0 & v3.0) with page navigation, annotations, stamps, signatures, undo/redo, and export controls. | [Repo](https://github.com/ShivamRaghuvanshi2006/PDForge) |
+### [ReelNest](https://github.com/ShivamRaghuvanshi2006/ReelNest) · Android download manager
+A privacy-first Android app for downloading videos from web pages and direct links alongside torrents. Built with React Native, Expo, Kotlin, and a Rust native engine powered by `librqbit`. Every "done" claim is tied to a contract test, and CI builds multi-ABI APKs and runs security audits.
 
-> **Currently exploring:** Cross-platform test reliability for `ReelNest`, hardening `LeetNudge` & `PDForge`, and genuine open-source contributions in Java, TypeScript, and Python tooling.
+`TypeScript` `React Native` `Expo` `Kotlin` `Rust` `librqbit`
+
+### [shutdown-watch](https://github.com/ShivamRaghuvanshi2006/shutdown-watch) · Network measurement toolkit
+A zero-dependency Python toolkit for detecting internet shutdowns through DNS, TCP, TLS, and HTTP probes, paired with a delay-tolerant epidemic mesh simulator and an interactive research dashboard.
+
+`Python` `RFC 1035 DNS` `Networking` `Simulation`
+
+### [LeetNudge](https://github.com/ShivamRaghuvanshi2006/LeetNudge) · Coding practice dashboard
+A React + Vite study workspace for DSA practice, with structured topic progress views, a focus timer, and a companion Manifest V3 browser extension for tracking practice activity.
+
+`React 18` `Vite` `Tailwind CSS` `Chrome Extension MV3`
+
+### [PDForge](https://github.com/ShivamRaghuvanshi2006/PDForge) · Browser PDF editor
+A standalone, client-side PDF editing prototype built on PDF.js. It runs entirely in the browser and includes page navigation, annotations, stamps, signatures, undo/redo, and export controls.
+
+`JavaScript` `HTML5` `PDF.js`
+
+### [DSA-leetcode-](https://github.com/ShivamRaghuvanshi2006/DSA-leetcode-) · Problem-solving archive
+A structured archive of LeetCode solutions organized by problem ID and title, with per-problem READMEs. It currently contains **771 problem folders** and **762 solution files** across Python, Java, SQL, C++, and JavaScript.
+
+`Python` `Java` `SQL` `C++` `JavaScript`
+
+### [Insta-Unfollower-Tracker](https://github.com/ShivamRaghuvanshi2006/Insta-Unfollower-Tracker) · Private follower-diff tool
+A local-only browser tool that compares your own official Instagram data export (`followers_1.json` and `following.json`) to show who does not follow you back. No login, cookies, scraping, or third-party servers.
+
+`JavaScript` `Privacy-first` `Data export`
+
+> **Currently working on:** hardening ReelNest's dependency surface, improving LeetNudge and PDForge, and growing genuine open-source contributions in TypeScript, Python, and systems tooling.
 
 <p align="center">
   <img src="assets/divider.svg" alt="" width="100%" />
@@ -55,21 +69,21 @@ I'm a **BTech Information Technology** student at **Maharaja Agrasen Institute o
   <tr>
     <td width="33%" valign="top">
       <strong>Languages</strong><br /><br />
-      <code>Java</code> · <code>Python</code> · <code>JavaScript</code><br />
-      <code>TypeScript</code> · <code>SQL</code> · <code>C++</code><br />
-      <code>Kotlin</code> · <code>Rust</code> · <code>Bash</code>
+      <code>Kotlin</code> <code>Java</code> <code>Python</code><br />
+      <code>TypeScript</code> <code>JavaScript</code> <code>SQL</code><br />
+      <code>Rust</code> <code>C++</code>
     </td>
     <td width="33%" valign="top">
       <strong>Frameworks &amp; Platforms</strong><br /><br />
-      <code>React 18</code> · <code>Vite</code> · <code>Tailwind CSS</code><br />
-      <code>React Native</code> · <code>Expo SDK 58</code><br />
-      <code>Android</code> · <code>Chrome Extensions (MV3)</code>
+      <code>React 18</code> <code>Vite</code> <code>Tailwind CSS</code><br />
+      <code>React Native</code> <code>Expo</code> <code>Android</code><br />
+      <code>Chrome Extensions (MV3)</code>
     </td>
     <td width="33%" valign="top">
-      <strong>Systems, Tools &amp; Quality</strong><br /><br />
-      <code>Git &amp; GitHub Actions</code> · <code>librqbit</code><br />
-      <code>RFC 1035 DNS / TCP / TLS</code><br />
-      <code>Unit &amp; Contract Testing</code> · <code>Security Audits</code>
+      <strong>Systems &amp; Quality</strong><br /><br />
+      <code>GitHub Actions</code> <code>librqbit</code><br />
+      <code>DNS / TCP / TLS</code><br />
+      <code>Unit &amp; Contract Tests</code> <code>Security Audits</code>
     </td>
   </tr>
 </table>
@@ -78,19 +92,19 @@ I'm a **BTech Information Technology** student at **Maharaja Agrasen Institute o
   <img src="assets/divider.svg" alt="" width="100%" />
 </p>
 
-## GitHub Metrics &amp; Engineering Activity
+## GitHub Activity
 
 <p align="center">
-  <img src="assets/metrics/metrics.base.svg" alt="GitHub profile summary and isometric contribution calendar" width="49%" />
-  <img src="assets/metrics/metrics.languages.svg" alt="Languages breakdown and coding habits" width="49%" />
+  <img src="assets/metrics/metrics.base.svg" alt="GitHub overview and isometric contribution calendar" width="100%" />
 </p>
 
 <p align="center">
-  <img src="assets/metrics/metrics.achievements.svg" alt="GitHub achievements and recent activity" width="98%" />
+  <img src="assets/metrics/metrics.languages.svg" alt="Language breakdown and coding habits" width="49%" />
+  <img src="assets/metrics/metrics.achievements.svg" alt="GitHub achievements and recent activity" width="49%" />
 </p>
 
 <p align="center">
-  <sub>Metrics workflow powered by <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a> (<code>v3.34</code>, pinned SHA). Automated updates exclude bot-commit forks to reflect genuine engineering work.</sub>
+  <sub>Metrics generated daily by <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a> v3.34 (pinned commit SHA). The bot-commit fork <code>green-commit</code> is excluded so the activity shown reflects genuine engineering work.</sub>
 </p>
 
 <p align="center">
