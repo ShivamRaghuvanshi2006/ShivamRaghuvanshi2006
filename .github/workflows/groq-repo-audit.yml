@@ -116,21 +116,22 @@ jobs:
           gh label create "priority:P2" --repo "$GITHUB_REPOSITORY" --color "d93f0b" --description "Medium-priority audit finding" --force
           gh label create "priority:P3" --repo "$GITHUB_REPOSITORY" --color "fbca04" --description "Low-priority audit finding" --force
 
-          title="[repo-audit] $today"
-          existing="$(gh issue list --repo "$GITHUB_REPOSITORY" --state all --search "\"$title\" in:title" --json number --jq '.[0].number // empty')"
+          title="[repo-audit] Rolling Weekly Portfolio Audit"
+          body_dated="$(printf '### Weekly snapshot — %s\n\n%s' "$today" "$body")"
+          existing="$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')"
 
           if [ -n "$existing" ]; then
-            gh issue comment "$existing" --repo "$GITHUB_REPOSITORY" --body "$body"
+            gh issue comment "$existing" --repo "$GITHUB_REPOSITORY" --body "$body_dated"
             gh issue edit "$existing" --repo "$GITHUB_REPOSITORY" --add-label "automated-report"
             if [ -n "$priority" ]; then
               gh issue edit "$existing" --repo "$GITHUB_REPOSITORY" --add-label "$priority"
             fi
-            echo "Updated existing audit issue #$existing."
+            echo "Updated rolling audit issue #$existing."
           else
             if [ -n "$priority" ]; then
-              gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "$body" --label "automated-report" --label "$priority"
+              gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "$body_dated" --label "automated-report" --label "$priority"
             else
-              gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "$body" --label "automated-report"
+              gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "$body_dated" --label "automated-report"
             fi
-            echo "Created repository audit issue."
+            echo "Created rolling repository audit issue."
           fi

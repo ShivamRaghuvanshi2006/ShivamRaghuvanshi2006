@@ -151,13 +151,14 @@ jobs:
 
           report="$(jq -er '.choices[0].message.content | select(type == "string" and length > 0)' <<< "$response")"
 
-          title="[repo-health] $(date -u +%Y-%m-%d)"
-          existing="$(gh issue list --repo "$GITHUB_REPOSITORY" --state all --search "\"$title\" in:title" --json number --jq '.[0].number // empty')"
+          title="[repo-health] Rolling Daily Repository Health"
+          report_dated="$(printf '### Daily snapshot — %s\n\n%s' "$(date -u +%Y-%m-%d)" "$report")"
+          existing="$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')"
 
           if [ -n "$existing" ]; then
-            gh issue comment "$existing" --repo "$GITHUB_REPOSITORY" --body "$report"
-            echo "Updated existing daily health issue #$existing."
+            gh issue comment "$existing" --repo "$GITHUB_REPOSITORY" --body "$report_dated"
+            echo "Updated rolling daily health issue #$existing."
           else
-            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "$report"
-            echo "Created daily health issue."
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "$report_dated"
+            echo "Created rolling daily health issue."
           fi

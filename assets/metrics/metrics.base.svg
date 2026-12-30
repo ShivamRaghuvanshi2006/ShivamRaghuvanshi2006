@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220" role="img" aria-label="GitHub Overview">
+  <rect width="460" height="220" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <rect x="0" y="0" width="460" height="3" rx="1.5" fill="#8b5cf6"/>
+  <text x="22" y="34" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f0f6fc">GitHub Overview</text>
+  <text x="438" y="34" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#6e7681">snapshot · 2026-12-30</text>
+  <line x1="22" y1="48" x2="438" y2="48" stroke="#21262d" stroke-width="1"/>
+
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#c9d1d9">
+    <text x="22" y="76">Public Repositories</text><text x="438" y="76" text-anchor="end" font-family="Consolas, monospace" font-weight="700" fill="#38bdf8">14 (12 original)</text>
+    <text x="22" y="102">Pull Requests (1 yr)</text><text x="438" y="102" text-anchor="end" font-family="Consolas, monospace" font-weight="700" fill="#a78bfa">25</text>
+    <text x="22" y="128">Stars Earned</text><text x="438" y="128" text-anchor="end" font-family="Consolas, monospace" font-weight="700" fill="#facc15">2</text>
+    <text x="22" y="154">Active Workflows</text><text x="438" y="154" text-anchor="end" font-family="Consolas, monospace" font-weight="700" fill="#34d399">24</text>
+    <text x="22" y="180">DSA Problem Archive</text><text x="438" y="180" text-anchor="end" font-family="Consolas, monospace" font-weight="700" fill="#f0f6fc">771 folders</text>
+  </g>
+  <text x="22" y="205" font-family="Consolas, monospace" font-size="10" fill="#6e7681">Auto-refreshed by lowlighter/metrics (bot forks excluded)</text>
+</svg>
